@@ -1,0 +1,15 @@
+Next gen class daY 4
+
+using the li tag without been embeded in the ul or ol tag doesnt show bulletin points or number. 
+img doesnt have a clossing tag 
+
+main tag 
+nav tag
+header tag
+section tag
+
+in css;
+class is used to reference dot (.) 
+id is used to reference hash (#)
+
+section of skill
